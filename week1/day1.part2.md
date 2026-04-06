@@ -114,6 +114,7 @@ You've successfully:
 - How to create dynamic HTML responses with AI-generated content
 
 ## Next Steps:
+- For how to run the **instant** app locally, customize it with query parameters, and use the interactive API docs, see [instant/README.md](instant/README.md).
 - Try modifying the prompt to create different types of content
 - Add query parameters to customize the AI's response
 - Experiment with different OpenAI models
